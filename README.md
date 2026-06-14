@@ -8,6 +8,7 @@ A full-stack performance management tool for a team of 20 employees. Managers sc
 
 ## ✨ Features
 
+
 ### Two User Roles
 | Role | Capabilities |
 |------|-------------|

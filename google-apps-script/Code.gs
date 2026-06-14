@@ -16,7 +16,7 @@ const USER_COLUMNS = [
   "department", "initials", "avatar", "managerId", "createdAt",
 ];
 
-// ── Sheet helpers ────────────────────────────────────────────────
+// ── Sheet helper
 
 function getReviewSheet() {
   const ss = SpreadsheetApp.openById(SPREADSHEET_ID);

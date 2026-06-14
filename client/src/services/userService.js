@@ -1,4 +1,4 @@
-const BASE_URL = import.meta.env.VITE_SHEETS_API_URL || "";
+const BASE_URL = import.meta.env.VITE_API_URL || "";
 export const isDemoMode = !BASE_URL;
 
 const DEMO_USERS_KEY = "crystal_users_demo";

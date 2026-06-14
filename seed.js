@@ -82,7 +82,7 @@ function generateReviews() {
 
 async function run() {
   console.log("Seeding Google Sheets...");
-  // 1. Send Users
+  // 1. Send Users 
   let userCount = 0;
   for (const user of DEMO_SEED_USERS) {
     try {

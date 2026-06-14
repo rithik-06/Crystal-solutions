@@ -14,7 +14,7 @@ const GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions";
 const GROQ_API_KEY = process.env.GROQ_API_KEY;
 const SHEETS_URL   = process.env.SHEETS_URL || process.env.VITE_SHEETS_API_URL;
 
-// ── AI proxy ─────────────────────────────────────────────────────
+// ── AI proxy ───
 app.post(["/api/claude", "/api/ai"], async (req, res) => {
   if (!GROQ_API_KEY) {
     return res.status(500).json({ error: "GROQ_API_KEY not set in .env" });
